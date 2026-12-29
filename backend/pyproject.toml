@@ -1,0 +1,12 @@
+[project]
+name = "briefready-backend"
+version = "1.0.0"
+description = "BriefReady FastAPI + LangGraph backend"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = [
+    "live: acceptance tests that call the real Google Gemini API (require LLM_API_KEY)",
+]
