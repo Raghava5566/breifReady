@@ -1,3 +1,4 @@
+
 # BriefReady
 
 BriefReady is a single-page web app that turns a vague, pasted client project request into a clear, evidence-linked, editable project brief.
@@ -161,4 +162,9 @@ pytest tests/test_acceptance_live.py -m live -v
 
 1. **Diff & Revision History**: Track client request revisions alongside brief edits so agencies can see exactly what changed after clarification replies.
 2. **Multi-Category Conflict Guards**: Expand plain-Python contradiction checks beyond page counts to budgets, dates, and mutually exclusive feature claims.
+3. **Structured Export Formats**: Add one-click Markdown, PDF, and Shareable Read-Only Brief exports while preserving inline evidence quote citations.
+
+# breifReady
+Turn vague project requests into clear, evidence-linked, editable briefs using AI agents.
+
 3. **Structured Export Formats**: Add one-click Markdown, PDF, and Shareable Read-Only Brief exports while preserving inline evidence quote citations.
